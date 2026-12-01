@@ -1,0 +1,9 @@
+.git
+.github
+.gitignore
+.pre-commit-config.yaml
+.travis.yml
+Dockerfile
+**/__pycache__
+**/*.pyc
+-*
