@@ -7,8 +7,9 @@ https://hub.docker.com/repository/docker/andriikagaml/todoapp/general
 
 docker build -t todoapp:1.0.0 .
 
-## Run
+## Pull & Run
 
+docker pull andriikagaml/todoapp
 docker run -d -p 8080:8080 --name todoapp andriikagaml/todoapp:1.0.0
 
 ## Application
