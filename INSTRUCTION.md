@@ -5,7 +5,7 @@ https://hub.docker.com/repository/docker/andriikagaml/todoapp/general
 
 ## Build
 
-docker pull andriikagaml/todoapp
+docker build -t todoapp:1.0.0 .
 
 ## Run
 
