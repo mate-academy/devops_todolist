@@ -12,7 +12,7 @@ docker build -t todoapp:1.0.0 .
 ## Run the Container
 To run the container in detached mode:
 ```bash
-docker run -d -p 8080:8080 --name todoapp sobeugene/todoapp:1.0.0
+docker run -d -p 8080:8080 --name todoapp todoapp:1.0.0
 ```
 
 ## Access the Application
