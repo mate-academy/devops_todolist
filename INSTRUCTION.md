@@ -2,7 +2,7 @@
 
 ## Docker Hub
 
-Image: https://hub.docker.com/r/ВАШ_ЛОГІН/todoapp
+Image: https://hub.docker.com/r/arturchiknt/todoapp
 
 ## Build the image
 
@@ -19,8 +19,8 @@ docker run -p 8080:8080 todoapp
 Or run the ready image from Docker Hub:
 
 ```
-docker pull ВАШ_ЛОГІН/todoapp:1.0.0
-docker run -p 8080:8080 ВАШ_ЛОГІН/todoapp:1.0.0
+docker pull arturchiknt/todoapp:1.0.0
+docker run -p 8080:8080 arturchiknt/todoapp:1.0.0
 ```
 
 ## Access the application
