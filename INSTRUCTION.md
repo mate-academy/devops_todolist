@@ -6,7 +6,7 @@ https://hub.docker.com/repository/docker/khbs258/todoapp/general
 
 command to build & run app:
 docker build -t todoapp:1.0.0 .
-docker run -p 8080:8080 todoapp
+docker run -p 8080:8080 todoapp:1.0.0 
 
 ##
 app is available on:
