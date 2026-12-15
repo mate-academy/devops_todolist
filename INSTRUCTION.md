@@ -1,11 +1,11 @@
 #
-link to docker repository:
-https://hub.docker.com/repository/docker/khbs258/todoapp-py/general
+link to my docker repository:
+https://hub.docker.com/repository/docker/khbs258/todoapp/general
 
 ##
 
 command to build & run app:
-docker build -t todoapp .
+docker build -t todoapp:1.0.0 .
 docker run -p 8080:8080 todoapp
 
 ##
