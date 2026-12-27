@@ -16,7 +16,7 @@ Image tag: `1.0.0`
 ## 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/devops_todolist.git
+git clone https://github.com/anastasiiabudko/devops_todolist.git
 cd devops_todolist
 ```
 
