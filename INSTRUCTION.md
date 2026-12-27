@@ -1,70 +1,90 @@
 # ToDo App — Docker Instructions
 
-## Docker Hub Repository
+## Docker Hub
 
-Docker Hub image: https://hub.docker.com/r/anastasiiabudko/todoapp
+Docker image is available on Docker Hub:
 
-Image name: `anastasiiabudko/todoapp`
+[https://hub.docker.com/r/anastasiiabudko/todoapp](https://hub.docker.com/r/anastasiiabudko/todoapp)
 
-Image tag: `1.0.0`
+**Image:** `anastasiiabudko/todoapp`
+
+**Tag:** `1.0.0`
 
 ## Prerequisites
 
-- Docker installed on your machine.
-- Docker Desktop running.
+Make sure you have installed:
 
-## 1. Clone the Repository
+- Docker
+- Git
+
+## Clone the repository
 
 ```bash
 git clone https://github.com/anastasiiabudko/devops_todolist.git
 cd devops_todolist
 ```
 
-## 2. Build the Docker Image
+## Build the Docker image
+
+Build the image locally:
 
 ```bash
 docker build -t todoapp:1.0.0 .
 ```
 
-## 3. Run the Container
+## Run the application
+
+You can run the application using either the locally built image or the image published on Docker Hub.
+
+### Option 1: Run the locally built image
 
 ```bash
 docker run -d -p 8080:8080 --name todoapp-container todoapp:1.0.0
 ```
 
-## 4. Access the Application
+### Option 2: Run the image from Docker Hub
 
-Open your web browser and navigate to:
-
-http://localhost:8080
-
-The ToDo application will be available on port `8080`.
-
-## 5. Pull the Image from Docker Hub
+Pull the image:
 
 ```bash
 docker pull anastasiiabudko/todoapp:1.0.0
 ```
 
-## 6. Run the Image from Docker Hub
+Run the container:
 
 ```bash
 docker run -d -p 8080:8080 --name todoapp-container anastasiiabudko/todoapp:1.0.0
 ```
 
-## 7. Stop the Container
+**Note:** These are alternative ways to run the application. Execute only one option at a time. If you have already started the container using the other option, stop and remove it before running this one.
+
+## Access the application
+
+Open your browser and navigate to:
+
+http://localhost:8080
+
+## Useful Docker commands
+
+Stop the container:
 
 ```bash
 docker stop todoapp-container
 ```
 
-## 8. Remove the Container
+Remove the container:
 
 ```bash
 docker rm todoapp-container
 ```
 
-## 9. View Container Logs
+View running containers:
+
+```bash
+docker ps
+```
+
+View container logs:
 
 ```bash
 docker logs todoapp-container
